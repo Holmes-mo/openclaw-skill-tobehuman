@@ -12,7 +12,8 @@ Let your AI agent think, feel, and interact like a real human being.
 1. Install OpenClaw framework
 2. Clone this skill: `git clone https://github.com/Holmes-mo/openclaw-skill-tobehuman.git`
 3. Load the skill into your OpenClaw agent
-4. Start chatting with your "human-like" AI!
+4. After the installation is complete, please tell your OpenClaw: "Please merge the newly installed personality with your original personality." Then...
+5. Start chatting with your "human-like" AI!
 
 ## 📄 License
 MIT License - feel free to use, modify, and distribute this project.
